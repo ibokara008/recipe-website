@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oppskriftssiden</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='recipe-website.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Velkommen til Oppskriftssiden 🍴</h1>
+            <p>Oppdag og lag dine egne oppskrifter på en enkel og morsom måte!</p>
+        </header>
+
+        <div class="buttons">
+            <a href="{{ url_for('register') }}" class="btn btn-secondary">Logg inn</a>
+        </div>
+
+
+        <section class="about">
+    <h2>Hva er Oppskriftssiden?</h2>
+    <p>
+        Oppskriftssiden er et sted hvor du kan oppdage nye oppskrifter,
+        dele dine egne matretter og lære å lage fantastisk mat.
+        Her kan både nybegynnere og erfarne kokker finne inspirasjon.
+    </p>
+</section>
+
+<section class="gallery">
+    <h2>Noen retter du kan finne</h2>
+
+    <div class="image-grid">
+        <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" alt="Pasta">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c" alt="Salat">
+        <img src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d" alt="Burger">
+    </div>
+</section>
+
+
+
+
+        <footer>
+            <p>&copy; 2026 Oppskriftssiden. Alle rettigheter reservert.</p>
+            <p>LAGET AV: IBRAHIM KARA</p>
+        </footer>
+    </div>
+</body>
+</html>

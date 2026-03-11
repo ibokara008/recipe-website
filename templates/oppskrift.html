@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>oppskrifter</title>
+     <link rel="stylesheet" href="{{ url_for('static', filename='recipe-website.css') }}">
+
+    
+</head>
+<body>
+    
+</body>
+</html>
+
+
+<div class="recipe-layout">
+
+    <!-- VENSTRE SIDE - LEGG TIL OPPSKRIFT -->
+    <div class="recipe-form">
+
+        <h2>Legg til oppskrift</h2>
+
+        <input id="title" placeholder="Navn på oppskrift">
+
+        <textarea id="ingredients" placeholder="Ingredienser (en per linje)"></textarea>
+
+        <textarea id="instructions" placeholder="Instruksjoner"></textarea>
+
+        <button onclick="addRecipe()" class="btn btn-primary">
+            Legg til oppskrift
+        </button>
+
+    </div>
+
+
+    <!-- HØYRE SIDE - OPPSKRIFTER -->
+    <div class="recipe-list">
+
+        <h2>Dine oppskrifter</h2>
+
+        <div id="recipes"></div>
+
+    </div>
+
+</div>
+
+
+
+<script>
+
+let recipes = []
+
+function addRecipe(){
+
+    const title = document.getElementById("title").value
+    const ingredients = document.getElementById("ingredients").value
+    const instructions = document.getElementById("instructions").value
+
+    if(!title) return
+
+    const recipe = {
+        id: Date.now(),
+        title,
+        ingredients,
+        instructions
+    }
+
+    recipes.push(recipe)
+
+    renderRecipes()
+
+}
+
+
+function renderRecipes(){
+
+    const container = document.getElementById("recipes")
+
+    container.innerHTML=""
+
+    recipes.forEach(recipe => {
+
+        const div = document.createElement("div")
+
+        div.className="recipe-card"
+
+        div.innerHTML = `
+        
+        <h3>${recipe.title}</h3>
+
+        <strong>Ingredienser:</strong>
+        <ul>
+        ${recipe.ingredients.split("\n").map(i=>`<li>${i}</li>`).join("")}
+        </ul>
+
+        <strong>Instruksjoner:</strong>
+        <p>${recipe.instructions}</p>
+
+        <div class="recipe-actions">
+
+        <button class="edit-btn" onclick="editRecipe(${recipe.id})">
+        Rediger
+        </button>
+
+        <button class="delete-btn" onclick="deleteRecipe(${recipe.id})">
+        Slett
+        </button>
+
+        </div>
+        `
+
+        container.appendChild(div)
+
+    })
+
+}
+
+
+function deleteRecipe(id){
+
+    recipes = recipes.filter(r => r.id !== id)
+
+    renderRecipes()
+
+}
+
+
+function editRecipe(id){
+
+    const recipe = recipes.find(r => r.id === id)
+
+    const newTitle = prompt("Rediger navn:", recipe.title)
+
+    if(newTitle !== null){
+        recipe.title = newTitle
+    }
+
+    renderRecipes()
+
+}
+
+</script>

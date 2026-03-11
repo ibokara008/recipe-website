@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='recipe-website.css') }}">
+</head>
+<body>
+    <div class="container1">
+        <header>
+            <h1 class="top-text">oppskrifter</h1>
+            <p>Her kan du logge inn og registrere</p>
+
+        </header>
+
+ <div class="wrapper">
+    <form action="">
+        <h1>Login</h1>
+        <div class="input-box">
+            <input type="text" placeholder="Username" required>
+        </div>
+                <div class="input-box">
+            <input type="password" placeholder="password" required>
+        </div>
+        <div class="remember-forgot">
+            <label><input type="checkbox">remember me</label>
+        </div>
+
+        <!-- <p>har ikke bruker?  <a href="{{ url_for('login') }}">Register</a></p> -->
+
+
+        <button type="submit" class="btn">Login</button>
+        <div class="Register-link">
+    
+
+    </form>
+ </div>
+
+</body>

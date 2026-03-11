@@ -1,0 +1,377 @@
+/* Reset og grunnleggende styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to bottom right, #fff7f0, #ffe5d9);
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+
+/* registrerings nettside sin boks og hva som er inni boksen */
+.wrapper{
+    width: 420px;
+    background: white;
+    color: #ff6f61;
+    border-radius: 12px;
+    padding: 30px 10px;
+
+}
+
+.wrapper h1{
+    font-size: 36px;
+    text-align: center;
+}
+
+.wrapper .input-box{
+    width: 100%;
+    height: 50px;
+    background: white;
+    margin: 30px 0;
+    
+   
+}
+
+
+.input-box input{
+width: 100%;
+height: 100%;
+background: transparent;
+border: none;
+outline: none;
+border: 2px solid color #ff6f61;
+box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+border-radius: 20px;
+font-size: 16px;
+color: #000000;
+padding: 20px 45px 20px 20px;
+
+
+}
+
+
+.input-box input::placeholder{
+    color: #000000;
+    font-size: 14.5px;
+}
+
+.input-box i{
+position: absolute;
+top: 30%;
+transform: translate(-50%);
+font-size: 20px;
+}
+
+.wrapper .remember-forgot{
+display: flex;
+justify-content: space-between;
+font-size: 14.5;
+margin: -15px 0 15px;
+}
+
+.remember-forgot label input{
+    accent-color: #000;
+    margin-right: 3px;
+}
+
+.remember-forgot{
+    color:#000;
+    text-decoration: none;
+
+}
+
+.remember-forgot a:hover{
+text-decoration: underline;
+}
+
+.wrapper .btn{
+    width: 100%;
+    height: 45px;
+    background: #ffffff;
+    border: none;
+    outline: none;
+    border-radius: 45px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .25);
+    cursor: pointer;
+    font-size: 16px;
+    color: #333;
+    font-weight: 600;
+}
+
+.wrapper .register-link{
+    font-size: 14.5px;
+    text-align: center;
+    margin-top: 20px 0 15px;
+
+
+}
+
+.register-link p a{
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.register-link p a:hover{
+    text-decoration: underline;
+}
+
+
+
+
+
+
+
+/* Informasjonsseksjon */
+
+.about{
+    margin-top: 30px;
+    max-width: 600px;
+}
+
+.about h2{
+    color: #ff6f61;
+    margin-bottom: 10px;
+}
+
+.about p{
+    line-height: 1.6;
+}
+
+
+/* Bildegalleri */
+
+.gallery{
+    margin-top: 40px;
+    width: 100%;
+}
+
+.gallery h2{
+    color: #ff6f61;
+    margin-bottom: 20px;
+}
+
+.image-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px,1fr));
+    gap: 15px;
+}
+
+.image-grid img{
+    width: 100%;
+    border-radius: 12px;
+    object-fit: cover;
+    height: 150px;
+    transition: transform 0.3s;
+}
+
+.image-grid img:hover{
+    transform: scale(1.05);
+}
+
+
+
+
+
+/* Container */
+.container1 {
+    display: flex;
+    flex-direction: column; /* holder header og buttons vertikalt */
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    max-width: 600px;
+    height: 80%;
+    max-height: 800px;
+    margin: auto; /* sentrerer horisontalt */
+    background-color: #ffffffdd;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    padding: 50px 40px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+
+
+
+
+/* koden for nettsiden der du kan legge til oppskifter. */
+
+
+
+
+/* OPPSKRIFT LAYOUT */
+
+.recipe-layout{
+    display:flex;
+    gap:40px;
+    margin-top:40px;
+    width:100%;
+}
+
+/* venstre side */
+
+.recipe-form{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.recipe-form input,
+.recipe-form textarea{
+    padding:12px;
+    border-radius:10px;
+    border:2px solid #ff6f61;
+    font-family:inherit;
+}
+
+.recipe-form textarea{
+    min-height:100px;
+}
+
+
+/* høyre side */
+
+.recipe-list{
+    flex:1;
+}
+
+
+/* oppskrift kort */
+
+.recipe-card{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    margin-bottom:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.recipe-card h3{
+    color:#ff6f61;
+    margin-bottom:10px;
+}
+
+.recipe-card ul{
+    margin-left:20px;
+}
+
+.recipe-actions{
+    margin-top:10px;
+    display:flex;
+    gap:10px;
+}
+
+.recipe-actions button{
+    border:none;
+    padding:6px 10px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.edit-btn{
+    background:#ffe5d9;
+}
+
+.delete-btn{
+    background:#ff6f61;
+    color:white;
+}
+
+
+
+
+
+
+/* Header */
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #ff6f61;
+}
+
+header p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    color: #555;
+}
+
+/* Knapper */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+
+
+.btn {
+    padding: 12px 30px;
+    font-size: 1rem;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: #ff6f61;
+    color: #fff;
+}
+
+
+
+.btn-secondary {
+    background-color: #f2f2f2;
+    color: #333;
+    border: 2px solid #ff6f61;
+}
+
+.btn-secondary:hover {
+    background-color: #ffe5d9;
+}
+
+/* Footer */
+footer {
+    margin-top: 40px;
+    font-size: 0.9rem;
+    color: #888;
+}
+
+/* Responsiv */
+@media (max-width: 768px) {
+    .container1 {
+        width: 90%;
+        height: auto;
+        padding: 40px 20px;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    header p {
+        font-size: 1rem;
+    }
+
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
